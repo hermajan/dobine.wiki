@@ -1,4 +1,4 @@
-There are few PHP traits which you can use in your Doctrine entities.
+There are few [PHP traits](https://www.php.net/manual/en/language.oop5.traits.php) which you can use in your Doctrine entities.
 
 ## [Created](https://github.com/hermajan/dobine/blob/master/src/Attributes/Created.php)
 This is for saving `created` column in database which saves current datetime.
