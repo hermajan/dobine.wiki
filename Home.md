@@ -13,29 +13,29 @@ composer require hermajan/dobine
 Explore the library features by category:
 
 ### 🏗️ Foundation
-*   **[Entities](Entities.md)**: Base entity classes (`BaseEntity`, `DobineEntity`) and property accessors.
-*   **[Properties (Traits)](Properties.md)**: A rich set of traits for common entity behaviors:
+*   **[Entities](Entities)**: Base entity classes (`BaseEntity`, `DobineEntity`) and property accessors.
+*   **[Properties (Traits)](Properties)**: A rich set of traits for common entity behaviors:
     *   **Identifiers**: `Id`, `IdBig`, `Identable`
     *   **Behaviors**: `Sluggable`, `Sortable`, `Treeable`, `Localable`, `Iconable`, `Textable`
     *   **Timestamps**: `Creatable` (created at), `Dateable` (updated at)
     *   **Knp Integration**: `Translatable` support.
-*   **[Attributes](Attributes.md)**: Custom PHP attributes for entity configuration.
+*   **[Attributes](Attributes)**: Custom PHP attributes for entity configuration.
 
 ### 💾 Database & Mapping
-*   **[Types](Types.md)**: Custom DBAL mapping types like `EnumType` and `ArrayWithNullType`.
-*   **[Connections](Connections.md)**: Tools for managing database connections and parameters.
-*   **[Subscribers](Subscribers.md)**: Event subscribers for Doctrine, such as `TablePrefixSubscriber`.
+*   **[Types](Types)**: Custom DBAL mapping types like `EnumType` and `ArrayWithNullType`.
+*   **[Connections](Connections)**: Tools for managing database connections and parameters.
+*   **[Subscribers](Subscribers)**: Event subscribers for Doctrine, such as `TablePrefixSubscriber`.
 
 ### 🛠️ Application Logic & Helpers
-*   **[Facades](Facades.md)**: Base facade classes for implementing the service layer.
-*   **[Pagination](Pagination.md)**: Simple tools for handling result pagination.
-*   **[Utils](Utils.md)**: General-purpose string and data utilities used across the library.
+*   **[Facades](Facades)**: Base facade classes for implementing the service layer.
+*   **[Pagination](Pagination)**: Simple tools for handling result pagination.
+*   **[Utils](Utils)**: General-purpose string and data utilities used across the library.
 
 ## Framework Integration
 
 Dobine is framework-agnostic but provides specific configuration examples for:
-*   **[Symfony](Types.md#symfony)**: Configuration via `doctrine.yaml`.
-*   **[Nette (Nettrine)](Types.md#enumtype)**: Configuration via `.neon` files.
+*   **[Symfony](Types#symfony)**: Configuration via `doctrine.yaml`.
+*   **[Nette (Nettrine)](Types#enumtype)**: Configuration via `.neon` files.
 
 ---
 
