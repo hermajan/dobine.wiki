@@ -13,7 +13,7 @@ composer require hermajan/dobine
 Explore the library features by category:
 
 ### 🏗️ Foundation
-*   **[Entities](Entities)**: Base entity classes (`BaseEntity`, `DobineEntity`) and property accessors.
+*   **[Entities](./Entities)**: Base entity classes (`BaseEntity`, `DobineEntity`) and property accessors.
 *   **[Properties (Traits)](Properties)**: A rich set of traits for common entity behaviors:
     *   **Identifiers**: `Id`, `IdBig`, `Identable`
     *   **Behaviors**: `Sluggable`, `Sortable`, `Treeable`, `Localable`, `Iconable`, `Textable`
