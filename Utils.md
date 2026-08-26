@@ -1,4 +1,5 @@
-Utility classes with helper methods for string manipulation using [Symfony String](https://symfony.com/doc/current/components/string.html) component.
+<i id="wiki-icon">🛠️</i>
+<p id="wiki-perex">Utility classes with helper methods for string manipulation using <a href="https://symfony.com/doc/current/components/string.html">Symfony String</a> component.</p>
 
 ## [Strings](https://github.com/hermajan/dobine/blob/master/src/Utils/Strings.php)
 Class with static methods for string transformations.
