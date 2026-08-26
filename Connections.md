@@ -1,4 +1,7 @@
-Classes for connecting to a database via [Doctrine DBAL](https://www.doctrine-project.org/projects/doctrine-dbal/en/current/index.html) with support for loading parameters from configuration files and managing environments.
+<i id="wiki-icon">🖇️</i>
+<p id="wiki-perex">Classes for connecting to a database via <a href="https://www.doctrine-project.org/projects/doctrine-dbal/en/current/index.html">Doctrine DBAL</a>.
+
+There is support for loading parameters from configuration files and managing environments.
 
 ## [DBAL](https://github.com/hermajan/dobine/blob/master/src/Connections/DBAL.php)
 Class for getting a connection to a MySQL database via Doctrine. It can connect using an array of parameters directly or load them from a configuration file. It also handles disconnecting from the database.
