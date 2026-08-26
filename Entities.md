@@ -1,4 +1,5 @@
-There are some custom [Doctrine entities](https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/reference/basic-mapping.html#basic-mapping).
+<i id="wiki-icon">👾</i>
+<p id="wiki-perex">Custom <a href="https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/reference/basic-mapping.html#basic-mapping">Doctrine entities</a>.</a>
 
 ## [BaseEntity](https://github.com/hermajan/dobine/blob/master/src/Entities/BaseEntity.php)
 Abstract entity class which can be extended. Uses [Arrayable](https://github.com/hermajan/dobine/wiki/Properties#arrayable) trait and Nette `SmartObject`.
