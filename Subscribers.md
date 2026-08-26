@@ -1,4 +1,5 @@
-Classes which enhances [Doctrine event subscribers](https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/reference/events.html).
+<i id="wiki-icon">🔔</i>
+<p id="wiki-perex">Classes which enhances <a href="https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/reference/events.html">Doctrine event subscribers</a>.</p>
 
 ## [TablePrefixSubscriber](https://github.com/hermajan/dobine/blob/master/src/Subscribers/TablePrefixSubscriber.php)
 Subscriber can setup database table prefixes for you Doctrine entities. It is inspired by [Doctrine TablePrefix listener](https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/cookbook/sql-table-prefixes.html).
