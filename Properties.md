@@ -1,4 +1,5 @@
-[PHP traits](https://www.php.net/manual/en/language.oop5.traits.php) which can be used in your [Doctrine entities](https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/reference/basic-mapping.html#basic-mapping) to add common properties and behavior.
+<i id="wiki-icon">🪶</i>
+<p id="wiki-perex"><a href="https://www.php.net/manual/en/language.oop5.traits.php">PHP traits</a> which can be used in your <a href="https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/reference/basic-mapping.html#basic-mapping">Doctrine entities</a> to add common properties and behavior.</p>
 
 ## [Arrayable](https://github.com/hermajan/dobine/blob/master/src/Properties/Arrayable.php)
 Trait for converting an entity from and to an array. Method `fromArray` sets entity properties from an associative array and `toArray` returns entity properties as an array.
