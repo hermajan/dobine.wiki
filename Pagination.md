@@ -1,4 +1,5 @@
-This includes classes which enhances [Doctrine Pagination](https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/tutorials/pagination.html).
+<i id="wiki-icon">📑</i>
+<p id="wiki-perex">Classes which enhances <a href="https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/tutorials/pagination.html">Doctrine Pagination</a>.</p>
 
 ## [Paginator](https://github.com/hermajan/dobine/blob/master/src/Pagination/Paginator.php)
 Class extends [Doctrine Paginator](https://github.com/doctrine/orm/blob/2.14.x/lib/Doctrine/ORM/Tools/Pagination/Paginator.php) with methods for applying pagination to queries and converting results to an array.
