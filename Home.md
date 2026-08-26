@@ -1,3 +1,4 @@
+<i id="wiki-icon">🏠</i>
 <p id="wiki-perex">Lightweight library providing useful extensions, traits, and utilities for <a href="https://www.doctrine-project.org/">Doctrine ORM/DBAL</a>, designed to speed up the development of PHP applications.</p>
 
 ## 📥 Installation
