@@ -1,4 +1,7 @@
-Here are custom mapping types for Doctrine entities. More information what the custom types are is in [Doctrine documentation](https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/cookbook/custom-mapping-types.html).
+<i id="wiki-icon">🔠</i>
+<p id="wiki-perex">Custom mapping types for Doctrine entities.</p>
+
+More information what the custom types are is in [Doctrine documentation](https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/cookbook/custom-mapping-types.html).
 
 How to register them in:
 * Doctrine - https://www.doctrine-project.org/projects/doctrine-orm/en/2.14/cookbook/custom-mapping-types.html
