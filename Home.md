@@ -1,6 +1,6 @@
 <p id="wiki-perex">Lightweight library providing useful extensions, traits, and utilities for <a href="https://www.doctrine-project.org/">Doctrine ORM/DBAL</a>, designed to speed up the development of PHP applications.</p>
 
-## Installation
+## 📥 Installation
 
 Install the package via [Composer](https://getcomposer.org):
 
@@ -8,7 +8,7 @@ Install the package via [Composer](https://getcomposer.org):
 composer require hermajan/dobine
 ```
 
-## Documentation
+## 📚 Documentation
 
 Explore the library features by category:
 
@@ -31,7 +31,7 @@ Explore the library features by category:
 *   **[Pagination](Pagination)**: Simple tools for handling result pagination.
 *   **[Utils](Utils)**: General-purpose string and data utilities used across the library.
 
-## Framework Integration
+## ⚙️ Framework Integration
 
 Dobine is framework-agnostic but provides specific configuration examples for:
 *   **[Symfony](Types#symfony)**: Configuration via `doctrine.yaml`.
